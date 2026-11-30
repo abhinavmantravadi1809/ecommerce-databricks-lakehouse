@@ -3,4 +3,4 @@
 *.pyc
 .ds_store
 .env
-
+data/
